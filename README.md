@@ -12,7 +12,8 @@ _By [codeschris](https://github.com/codeschris)_
 - **git branch**:
   - (-M branch_name): renaming a branch
   - _leave blank_: checking branches available in the repo
-- **git remote add origin _https://-url-of-the-project_**: connecting your origin (project in Git) to remote (local project)
+  - (--delete branch_name): delete a branch
+- **git remote add origin _https://url-of-the-project_**: connecting your origin (project in Git) to remote (local project)
 - **git push**:
   - (-u origin branch_name): pushing to a new branch in origin
   - _leave blank_: pushing to existing branch in origin
